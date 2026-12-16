@@ -1,5 +1,11 @@
 # My Themes for Omarchy
 
+## ⚡ One-line install
+
+```sh
+omarchy plugin add https://github.com/RobbieUK1/My-Themes-for-Omarchy --enable
+```
+
 A lightweight, searchable picker for your custom Omarchy themes. Python standard library only. Built-in themes and the original picker remain untouched.
 
 **[Download v0.2 ZIP](https://github.com/RobbieUK1/My-Themes-for-Omarchy/releases/download/v0.2/My-Themes-for-Omarchy-v0.2.zip)** · **[Release notes](https://github.com/RobbieUK1/My-Themes-for-Omarchy/releases/tag/v0.2)**
